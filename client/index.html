@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>rediit core game | Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="glass-bg"></div>
+    
+    <header>
+        <div class="logo">✨ rediit <span>core</span></div>
+        <div class="network-badge">Stellar Soroban</div>
+    </header>
+
+    <main>
+        <section class="player-info card">
+            <h2>Player Profile</h2>
+            <div class="address" id="player-address">Loading...</div>
+            <div class="stats-row">
+                <div class="stat">
+                    <label>High Score</label>
+                    <span id="player-score">0</span>
+                </div>
+                <div class="stat">
+                    <label>Wave Rewards</label>
+                    <span id="player-rewards">0</span>
+                </div>
+                <div class="stat">
+                    <label>Items Owned</label>
+                    <span id="player-inventory-count">0</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="wave-contribution card">
+            <div class="wave-header">
+                <h2>🌊 Stellar Wave: Fix, Merge, Earn</h2>
+                <div class="badge-new">Wave 1 Active</div>
+            </div>
+            <p>Contribute to the rediit core engine to earn Soroban rewards.</p>
+            <div class="goals-grid">
+                <div class="goal">
+                    <h4>Optimization</h4>
+                    <p>Reduce WASM size</p>
+                    <span class="points">+250 pts</span>
+                </div>
+                <div class="goal">
+                    <h4>Security</h4>
+                    <p>Implement guards</p>
+                    <span class="points">+500 pts</span>
+                </div>
+                <div class="goal">
+                    <h4>Art</h4>
+                    <p>Add 2D sprites</p>
+                    <span class="points">+150 pts</span>
+                </div>
+            </div>
+            <button onclick="claimRewards()" class="btn btn-primary" style="margin-top: 1.5rem; width: 100%;">Claim Wave Rewards</button>
+        </section>
+
+        <section class="game-actions">
+            <button onclick="simulateQuest()" class="btn btn-primary">Complete Daily Quest (+20 XP)</button>
+            <button onclick="refreshData()" class="btn btn-secondary">Sync with Ledger</button>
+        </section>
+
+        <section class="shop card">
+            <h2>Item Shop</h2>
+            <div id="item-list" class="grid">
+                <!-- Items will be injected here -->
+            </div>
+        </section>
+
+        <section class="inventory card">
+            <h2>Your Inventory</h2>
+            <div id="inventory-list" class="tag-cloud">
+                <!-- Inventory tags here -->
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
