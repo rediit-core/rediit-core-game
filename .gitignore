@@ -1,0 +1,25 @@
+# Rust build artifacts
+/target/
+**/*.rs.bk
+
+# Node dependencies and build output
+node_modules/
+client/dist/
+client/*.tsbuildinfo
+
+# Vite emits JS/d.ts next to the TS config; keep only the source
+client/vite.config.js
+client/vite.config.d.ts
+client/vite.config.node.js
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Editor / OS
+.DS_Store
+*.log
+.idea/
+.vscode/*
+!.vscode/extensions.json

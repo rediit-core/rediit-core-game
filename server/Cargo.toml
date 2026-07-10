@@ -9,4 +9,12 @@ tokio = { version = "1.36", features = ["full"] }
 serde = { version = "1.0", features = ["derive"] }
 serde_json = "1.0"
 reqwest = { version = "0.11", features = ["json"] }
-stellar-sdk = "0.1" # Placeholder or actual if user has access, usually developers use reqwest to Horizon
+tower-http = { version = "0.5", features = ["cors"] }
+ed25519-dalek = { version = "2", features = ["rand_core"] }
+stellar-strkey = "0.0.18"
+rand = "0.8"
+base64 = "0.22"
+
+[dev-dependencies]
+http-body-util = "0.1"
+tower = { version = "0.4", features = ["util"] }
